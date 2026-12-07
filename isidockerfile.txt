@@ -1,9 +1,9 @@
 FROM httpd:latest
-COPY Website/ /usr/local/apache2/htdocs/
+COPY Website/Portofolio/ /usr/local/apache2/htdocs/
 EXPOSE 80
 
 ---------------------------------------------------------------------
 
 FROM httpd:latest
-COPY Website/ /usr/share/nginx/html/
+COPY Website/Portofolio/ /usr/share/nginx/html/
 EXPOSE 80
