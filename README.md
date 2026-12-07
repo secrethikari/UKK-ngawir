@@ -4,7 +4,7 @@ cd web1_httpd_nama
 
 nano Dockerfile
 
-git clone link repo
+git clone [link repo](https://github.com/bimasukatido/Website.git)
 
 docker build -t web1_httpd .
 
