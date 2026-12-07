@@ -1,0 +1,27 @@
+Mengatasi Nano tidak bisa digunakan di Windows PowerShell:
+
+1. Install Nano menggunakan perintah:
+
+winget install GNU.Nano
+
+2. Periksa apakah Nano sudah terinstal:
+
+winget list --name nano
+
+3. Cari lokasi Nano:
+
+where.exe nano
+
+4. Jika tidak ditemukan, cari file nano.exe menggunakan:
+
+Get-ChildItem "$env:LOCALAPPDATA\Microsoft\WinGet" -Filter nano.exe -Recurse -ErrorAction SilentlyContinue
+
+5. Jika ditemukan tetapi belum dikenali, tambahkan folder Nano ke PATH.
+
+6. Tutup dan buka kembali PowerShell.
+
+7. Tes Nano menggunakan nano --version.
+
+8. Jika berhasil, gunakan nano Dockerfile untuk mengedit Dockerfile.
+
+Shortcut Nano: CTRL + O untuk menyimpan, Enter untuk konfirmasi, dan CTRL + X untuk keluar.
