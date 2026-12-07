@@ -1,0 +1,12 @@
+FROM httpd:lastest
+COPY Portofolio/ /usr/local/apache2/htdocs/
+EXPOSE 80
+
+---------------------------------------------------------------------
+
+FROM httpd:lastest
+COPY Portofolio/ /usr/share/nginx/html/
+EXPOSE 80
+
+---------------------------------------------------------------------
+
