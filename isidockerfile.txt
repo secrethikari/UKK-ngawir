@@ -4,6 +4,6 @@ EXPOSE 80
 
 ---------------------------------------------------------------------
 
-FROM httpd:latest
+FROM nginx:latest
 COPY Website/Portofolio/ /usr/share/nginx/html/
 EXPOSE 80
